@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        /*// Napraviti polje za 10 bilo kojih prirodnih brojeva
+        // ispisati sve brojeve u konzolu
+
+        let numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+        for (let index = 0; index < numbers .length; index++){
+            const number = numbers[index]
+            console.log(`For loop verzija: broj je ${numbers}`)
+        }
+
+
+
+        for(let index = 0; index < 10; index += 2){
+            consloe.log(index + 1)
+        }*/
+
+
+
+        //Napraviti polje phonesBrands u koje ćete spremiti 5 brandova telefona
+        //Pomoću for petlje ispisati brendove u konzolu
+        // Primjer ispisa: NAziv brenda je Apple
+
+
+        const phonesBrands = ["iphone", "samsung", "huawei", "xiaomi", "nokia"];
+        for (let index = 0; index < phonesBrands; index++) {
+            const brand = phonesBrands[index];
+            console.log(`Naziv brenda je ˘${brand}`);
+
+        }
+
+
+
+        // Napraviti polje books koje sadrži nekoliko knjige, svojstva knjige su:
+        // title, autor genre, numberOfPages
+        //pomoću for petlje ispisati svaku knjigu u konzolu:
+        //primjer ispisa: Naziv knjige je Mali princ, autor je Antonio de Saint-Exupe
+        // broj stranica je 120
+
+
+        const books = [
+            { title: "Mali princ", autor: "Antoine de Saint-Exupéry", genre: "Bajka", numberOfPages: 120 },
+            { title: "Ministarstvo budućnosti", autor: "Kim Stanley Robinson", genre: "Bajka", numberOfPages: 350 },
+            { title: "Mali Princ", autor: "Antoine de Saint-Exupéry", genre: "Bajka", numberOfPages: 500 }
+        ];
+        for (let index = 0; index < books.length; index++) {
+            const book = books[index]
+            console.log(`Naziv knjige je ${book.title}, autor je ${book.autor}, žanr je ${book.genre} i ima ${book.numberOfPages} stranica`);
+        }
+
+
+    </script>
+</body>
+
+</html>
